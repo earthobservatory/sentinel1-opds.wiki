@@ -2,7 +2,7 @@
 
 Hello! Welcome to the sentinel1-opds wiki! 
 
-Here, we will demonstrate how users can access AWS Opendata Registry's `sentinel1-slc-seasia-pds` bucket and process the data for scientific studies and harzards monitoring.
+Here, we will demonstrate how users can access AWS Opendata Registry's `sentinel1-slc-seasia-pds` bucket and process the data for scientific studies and hazard monitoring.
  
 ---
 
