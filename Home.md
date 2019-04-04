@@ -13,3 +13,8 @@ S1 Single Look Complex (SLC) data are a Level 1 SAR product. SLC datasets are us
  - [SLC Dataset (WIP)](https://github.com/earthobservatory/sentinel1-opds/wiki/Lombok-Earthquake:-SLC-Dataset)
  - [Methods (WIP)](https://github.com/earthobservatory/sentinel1-opds/wiki/Lombok-Earthquake:-Methods)
  - [Results (WIP)](https://github.com/earthobservatory/sentinel1-opds/wiki/Lombok-Earthquake:-Results)
+
+
+#### Acknowledgements
+
+We would like to thank Amazon Web Services for providing the storage resources for this program. Also, special thanks to the folks working on the ARIA system at [NASA JPL/Caltech](https://github.com/hysds) ([@pymonger](https://github.com/pymonger), [@hookhua](https://github.com/hookhua))for their contributions which are vital in making this possible.
