@@ -17,4 +17,4 @@ S1 Single Look Complex (SLC) data are a Level 1 SAR product. SLC datasets are us
 
 #### Acknowledgements
 
-We would like to thank Amazon Web Services for providing the storage resources for this program. Also, special thanks to the folks working on the ARIA system at [NASA JPL/Caltech](https://github.com/hysds) ([@pymonger](https://github.com/pymonger), [@hookhua](https://github.com/hookhua))for their contributions which are vital in making this possible.
+We would like to thank Amazon Web Services for providing the storage resources for this program. Also, special thanks to the folks working on the [ARIA](https://github.com/hysds) system at NASA JPL/Caltech for their contribution in making this possible.
