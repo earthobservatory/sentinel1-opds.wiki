@@ -1,13 +1,11 @@
----
 
-###### *Disclaimer: The material used in the tutorial, including analysis, figures, and results is produced by Rino Salman, PhD student at Earth Observatory of Singapore, in collaboration with postdoc scholars and faculty members at EOS. Rino will submit this study soon to a journal for publication. Please do not use the material shown in this tutorial for your work/take permission from the author of this study for using the material.*
-
----
+### Table of Contents
 
 1. [Introduction](#introduction)
 2. [Data and Methods](#data-and-methods)
 3. [Results and Discussion](#results-and-discussion)
 4. [Conclusion](#conclusion)
+
 
 ### Introduction
 
@@ -73,3 +71,19 @@ Similar interpretations can be made for other interferograms in the ascending an
 
 ### Conclusion
 Lombok Region in eastern Indonesia was battered by a series of earthquakes between July and August in 2018. Sentinel-1 SLC data are used to study the displacements and uplift caused due to these earthquakes. Results indicate that S1 SLC data succeeded in determining the displacements by creating interferograms and exploiting the phase information that is embedded in the SLCs. The tutorial showcases the usefulness of Sentinel-1 data in studying natural hazards. As Asia and SE Asia is prone to a range of natural hazards, Sentinel-1 can prove to be an indispensable tool to study and monitor such hazards.
+
+### Acknowledgements
+
+**Authors:
+<u>[Rino Salman](https://www.earthobservatory.sg/people/rino-salman)</u>**, _[Eric O. Lindsey](https://www.planetmechanic.net/)_, _[Shengji Wei](https://www.earthobservatory.sg/people/wei-shengji)_, _[Emma Hill](https://emmahill.squarespace.com/)_
+
+**Curators:** *Alok Bhardwaj, Shi Tong Chin*
+
+**References**:
+
+1. Ganas, A, Kourkouli, P, Briole, P, Moshou, A, Elias, P, Parcharidis, I, 2018. Coseismic Displacements from Moderate-Size Earthquakes Mapped by Sentinel-1 Differential Interferometry: The Case of February 2017 Gulpinar Earthquake Sequence (Biga Peninsula, Turkey). Remote Sens., 10, 1089, http://www.mdpi.com/2072-4292/10/7/1089 
+
+1. Manga, S.A. et al. (1994). Geological map of the Lombok sheet, West Nusatenggara. Scale 1:2500000
+
+1. Nugroho, S. P. (2018, October 1). Jangan lupa ribuan korban gempa Lombok sumbawa juga masih memerlukan bantuan kita. Retrieved from https://www.bnpb.go.id
+
