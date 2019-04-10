@@ -1,5 +1,6 @@
 ---
-**Disclaimer**: *The material used in the tutorial, including analysis, figures, and results is produced by Rino Salman, PhD student at Earth Observatory of Singapore, in collaboration with postdoc scholars and faculty members at EOS. Rino will submit this study soon to a journal for publication. Please do not use the material shown in this tutorial for your work/take permission from the author of this study for using the material.*
+
+###### *Disclaimer: The material used in the tutorial, including analysis, figures, and results is produced by Rino Salman, PhD student at Earth Observatory of Singapore, in collaboration with postdoc scholars and faculty members at EOS. Rino will submit this study soon to a journal for publication. Please do not use the material shown in this tutorial for your work/take permission from the author of this study for using the material.*
 
 ---
 
