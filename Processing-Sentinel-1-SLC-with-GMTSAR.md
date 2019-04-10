@@ -1,6 +1,6 @@
 
 ---
-###### _The content of the tutorial is produced by postdoc scholars and faculty members at the Earth Observatory of Singapore (Nanyang Technological University, Singapore). For permission to reproduce or use the content here for your work, please [contact our researchers](https://earthobservatory.sg/research-group/geodesy-group-emma-hill/people)._
+###### _For permission to use the content for your work, please [contact our researchers](https://earthobservatory.sg/research-group/geodesy-group-emma-hill/people)._
 ---
 
 **Curators:** _[Alok Bhardwaj](https://earthobservatory.sg/people/alok-bhardwaj), [Shi Tong Chin](https://earthobservatory.sg/people/chin-shi-tong)_
