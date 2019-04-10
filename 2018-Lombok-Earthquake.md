@@ -1,7 +1,13 @@
 
 ---
-###### _The content of the tutorial is produced by Rino Salman, PhD student at the Earth Observatory of Singapore (Nanyang Technological University, Singapore) in collaboration with postdoc scholars and faculty members at EOS (see [Acknowledgments](#acknowledgments)). For permission to reproduce or use the content here for your work, please [contact our researchers](https://earthobservatory.sg/research-group/geodesy-group-emma-hill/people)._
+###### _The content of the tutorial is produced by Rino Salman, PhD student at the Earth Observatory of Singapore (Nanyang Technological University, Singapore) in collaboration with postdoc scholars and faculty members at EOS. For permission to reproduce or use the content here for your work, please [contact our researchers](https://earthobservatory.sg/research-group/geodesy-group-emma-hill/people)._
 ---
+
+**Authors:
+<u>[Rino Salman](https://www.earthobservatory.sg/people/rino-salman)</u>**, _[Eric O. Lindsey](https://www.planetmechanic.net/)_, _[Shengji Wei](https://www.earthobservatory.sg/people/wei-shengji)_, _[Emma Hill](https://emmahill.squarespace.com/)_
+
+**Curators:** _[Alok Bhardwaj](https://earthobservatory.sg/people/alok-bhardwaj), [Shi Tong Chin](https://earthobservatory.sg/people/chin-shi-tong)_
+
 
 ### Table of Contents
 
@@ -76,14 +82,7 @@ Similar interpretations can be made for other interferograms in the ascending an
 ### Conclusion
 Lombok Region in eastern Indonesia was battered by a series of earthquakes between July and August in 2018. Sentinel-1 SLC data are used to study the displacements and uplift caused due to these earthquakes. Results indicate that S1 SLC data succeeded in determining the displacements by creating interferograms and exploiting the phase information that is embedded in the SLCs. The tutorial showcases the usefulness of Sentinel-1 data in studying natural hazards. As Asia and SE Asia is prone to a range of natural hazards, Sentinel-1 can prove to be an indispensable tool to study and monitor such hazards.
 
-### Acknowledgements
-
-**Authors:
-<u>[Rino Salman](https://www.earthobservatory.sg/people/rino-salman)</u>**, _[Eric O. Lindsey](https://www.planetmechanic.net/)_, _[Shengji Wei](https://www.earthobservatory.sg/people/wei-shengji)_, _[Emma Hill](https://emmahill.squarespace.com/)_
-
-**Curators:** _[Alok Bhardwaj](https://earthobservatory.sg/people/alok-bhardwaj), [Shi Tong Chin](https://earthobservatory.sg/people/chin-shi-tong)_
-
-**References**:
+### References
 
 1. Ganas, A, Kourkouli, P, Briole, P, Moshou, A, Elias, P, Parcharidis, I, 2018. Coseismic Displacements from Moderate-Size Earthquakes Mapped by Sentinel-1 Differential Interferometry: The Case of February 2017 Gulpinar Earthquake Sequence (Biga Peninsula, Turkey). Remote Sens., 10, 1089, http://www.mdpi.com/2072-4292/10/7/1089 
 
