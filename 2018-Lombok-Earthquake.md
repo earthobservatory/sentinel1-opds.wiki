@@ -39,7 +39,7 @@ In this tutorial, SLC data are used for studying ground displacements for the Lo
 
 ##### Figure 1: Location of Lombok, where a series of earthquakes occurred between July and August 2018. Earthquakes occurred in the Northern Region of Lombok with M6.4 on 28 July, M6.9 on 5 August, M6.3 and M6.9 on 19 August. 
 
-##### Table 1: Satellite pass, path, and frame number of SLCs for the Lombok 2018 earthquakes. SLC pairs are created to generate interferograms to study ground displacement
+##### Table 1: Satellite pass, path, frame number and download links of SLCs for the Lombok 2018 earthquakes. SLC pairs are created to generate interferograms to study ground displacement
 
 
 |Pass      |Path      |Frame    |Dates considered for <br> generating interferogram |SLC Download <br>(from opendataset bucket)  | POEORB <br>(from ESA)|
