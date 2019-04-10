@@ -4,6 +4,11 @@
 
 ---
 
+1. [Introduction](#introduction)
+2. [Data and Methods](#data-and-methods)
+3. [Results and Discussion](#results-and-discussion)
+4. [Conclusion](#conclusion)
+
 ### Introduction
 
 This tutorial showcases the application of Sentinel 1 Single Look Complex (SLC) data for studying ground movement during the 2018 Lombok earthquake, when a shallow earthquake series of magnitude 4.0 to 6.9 occurred in the northern region of Lombok, eastern Indonesia from July to December 2018 (Figure 1). 
@@ -64,3 +69,7 @@ Similar interpretations can be made for other interferograms in the ascending an
 </p>
 
 ##### Figure 2: Interferograms for each SLC pair for ascending (top row) and descending (bottom row) pass. Date pairs are chosen based on availability of SLC data as well as occurrence of earthquakes. 
+
+
+### Conclusion
+Lombok Region in eastern Indonesia was battered by a series of earthquakes between July and August in 2018. Sentinel-1 SLC data are used to study the displacements and uplift caused due to these earthquakes. Results indicate that S1 SLC data succeeded in determining the displacements by creating interferograms and exploiting the phase information that is embedded in the SLCs. The tutorial showcases the usefulness of Sentinel-1 data in studying natural hazards. As Asia and SE Asia is prone to a range of natural hazards, Sentinel-1 can prove to be an indispensable tool to study and monitor such hazards.
