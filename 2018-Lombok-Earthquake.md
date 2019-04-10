@@ -15,26 +15,41 @@ Sentinel-1 data is used in the tutorial to study ground displacements due to the
 
 ### Data and Methods
 
-The Sentinel-1 SLC dataset contains the Synthetic Aperture Radar (SAR) data obtained by the sensor Sentinel-1 operating in the microwave C-Band wavelength. The SAR sensors are installed on a two-satellite (Sentinel-1A and Sentinel-1B) constellation orbiting the Earth. The S1 SLC data are a Level-1 data product, which is obtained from Level-0 raw data after a series of processing steps including internal calibration, Doppler centroid estimation, single look complex focusing (range and azimuth processing) and some post-processing. The Level-1 SLC product consist of geo-referenced focused SAR data in slant-range geometry. The Level-1 SLC product also preserves the radar amplitude and phase information in all-weather, day or night conditions. For more information, on SLC product please refer Sentinel web-page of European Space Agency (ESA) (https://sentinel.esa.int/web/sentinel/missions/sentinel-1/data-products) . 
+The Sentinel-1 SLC dataset contains the Synthetic Aperture Radar (SAR) data obtained by the sensor Sentinel-1 operating in the microwave C-Band wavelength. The SAR sensors are installed on a two-satellite (Sentinel-1A and Sentinel-1B) constellation orbiting the Earth. The S1 SLC data are a Level-1 data product, which is obtained from Level-0 raw data after a series of processing steps including internal calibration, Doppler centroid estimation, single look complex focusing (range and azimuth processing) and some post-processing. The Level-1 SLC product consists of geo-referenced focused SAR data in slant-range geometry. The Level-1 SLC product also preserves the radar amplitude and phase information in all-weather, day or night conditions. For more information, on SLC product please refer Sentinel web-page of European Space Agency (ESA) (https://sentinel.esa.int/web/sentinel/missions/sentinel-1/data-products). 
 
 In this tutorial, SLC data are used for studying ground displacements for the Lombok earthquake series. Table 1 summarizes the S1 SLC data used in the study. The S1 satellite during its ascending pass has path 156 and frame 1149 over the Lombok region. Similarly, for the descending pass, path and frame are 32 and 619 respectively. For each ascending and descending pass, six SLCs are obtained. SLCs pairs are created to generate an interferogram for that pair that gives an estimate of ground displacements and uplift due to earthquakes. For example, the interferogram generated from the SLC pair of 27 July and 2 August will determine the ground displacement that occurred between these two dates. Similarly, interferograms for each SLC pair are created as shown in Figure 2. 
 
 <p align="center">
-<img src="https://github.com/earthobservatory/sentinel1-opds/blob/master/misc/lombokeq_location.png" width="650">
+<img src="https://github.com/earthobservatory/sentinel1-opds/blob/master/misc/lombokeq_location.png" width="750">
 </p>
-Figure 1: Location of Lombok, where a series of earthquake occurred between July and August 2018. Earthquakes occurred in the Northern Region of Lombok with M6.4 on 28 July, M6.9 on 5 August, M6.3 and M6.9 on 19 August. 
 
-Table 1: Satellite pass, path, and frame number of SLCs for the Lombok 2018 earthquakes. SLC pairs are created to generate interferograms to study ground displacement
+###### Figure 1: Location of Lombok, where a series of earthquake occurred between July and August 2018. Earthquakes occurred in the Northern Region of Lombok with M6.4 on 28 July, M6.9 on 5 August, M6.3 and M6.9 on 19 August. 
 
-```
-To add table
-```
+###### Table 1: Satellite pass, path, and frame number of SLCs for the Lombok 2018 earthquakes. SLC pairs are created to generate interferograms to study ground displacement
+
+
+|Pass      |Path      |Frame    |Dates considered for generating interferogram | Link to datasets |
+|----------|----------|---------|----------------------------------------------|------------------|
+|Ascending |156       |1149     |27 July and 2 August                          ||
+|Ascending |156       |1149     |2 and 8 August                                ||
+|Ascending |156       |1149     |14 and 20 August                              ||
+|Descending|32        |619      |18 and 30 July                                ||
+|Descending|32        |619      |30 July and 5 August                          ||
+|Descending|32        |619      |17 and 23 August                              ||
 
 A SLC contains SAR signal amplitude and phase information. Amplitude refers to the strength of the signal response from the ground, whereas phase measures the distance between satellite and ground as a fraction of the SAR signal. For a co-registered SLC pair, the difference in the phase information can be exploited to measure the changes in the topography on the ground that occurred between the acquisition of the SLCs in the pair. A series of steps are required to generate an interferogram from a SLC pair including co-registration of SLCs in the pair, speckle noise removal, and topography removal. For absolute values of ground displacements, phase unwrapping and phase to displacement conversion are applied. In this tutorial, we are demonstrating how to generate interferograms from a given SLC pair.
 
-The processing is done in GMTSAR which is an open source interferometric SAR (InSAR) processing software based on Generic Mapping Tools (GMT). Please refer to the GMTSAR website for further information (https://topex.ucsd.edu/gmtsar/). Please refer to this website for installation instructions for GMTSAR (http://gmt.soest.hawaii.edu/projects/gmt5sar/wiki). We also recommend to explore the UNAVCO website for course materials on GMTSAR software  (https://www.unavco.org/education/professional-development/short-courses/course-materials/insar/insar.html).
+The processing is done in GMTSAR which is an open source interferometric SAR (InSAR) processing software based on Generic Mapping Tools (GMT). The following is a list of online resources to learn more about GMTSAR:
+ * [GMTSAR website](https://topex.ucsd.edu/gmtsar/)
+ * [Installation instructions for GMTSAR](http://gmt.soest.hawaii.edu/projects/gmt5sar/wiki). 
+ * [GMTSAR software course materials on UNAVCO website](https://www.unavco.org/education/professional-development/short-courses/course-materials/insar/insar.html)
 
-At present, the GMTSAR code is not included in the tutorial. We will soon update the tutorial with properly annotated code for the users to reproduce the results. 
+---
+
+*At present, the GMTSAR code is not included in the tutorial. We will soon update the tutorial with properly annotated code for the users to reproduce the results.*
+
+---
+
 
 ### Results and Discussion
 
@@ -43,5 +58,7 @@ Figure 2 shows the interferograms for ascending pass in the top row and descendi
 Similar interpretations can be made for other interferograms in the ascending and descending pass. Interestingly, for two earthquakes of M 6.3 and M 6.9 on 19 August, fringes are stacked together more closely in the North and North-East part of Lombok representing ground displacement in both the passes. In the North, the color of fringes changes from blue to red in ascending pass denoting movement away from the satellite, whereas for the descending pass color changes from blue to yellow denoting movement towards the satellite. For the North-East part, the movement of the ground is away from the satellite in both the passes. Collectively, the North of Lombok may have experienced uplift while North-East part may have subsided due to the earthquake on 19 August.  
 
 <p align="center">
-<img src="https://github.com/earthobservatory/sentinel1-opds/blob/master/misc/lombok_ifg.png" width="650">
+<img src="https://github.com/earthobservatory/sentinel1-opds/blob/master/misc/lombok_ifg.png" width="800">
 </p>
+
+###### Figure 2: Interferograms for each SLC pair for ascending (top row) and descending (bottom row) pass. Date pairs are chosen based on availability of SLC data as well as occurrence of earthquakes. 
