@@ -1,11 +1,15 @@
 
+---
+###### _The material used in the tutorial, including analysis, figures, and results are produced by Rino Salman, PhD student at Earth Observatory of Singapore, in collaboration with postdoc scholars and faculty members at EOS (see [Acknowledgments](#acknowledgments)). For permission to reproduce or use the content here for your work, please [contact our researchers](https://earthobservatory.sg/research-group/geodesy-group-emma-hill/people)._
+---
+
 ### Table of Contents
 
 1. [Introduction](#introduction)
 2. [Data and Methods](#data-and-methods)
 3. [Results and Discussion](#results-and-discussion)
 4. [Conclusion](#conclusion)
-
+5. [Acknowledgments](#acknowledgments)
 
 ### Introduction
 
@@ -77,7 +81,7 @@ Lombok Region in eastern Indonesia was battered by a series of earthquakes betwe
 **Authors:
 <u>[Rino Salman](https://www.earthobservatory.sg/people/rino-salman)</u>**, _[Eric O. Lindsey](https://www.planetmechanic.net/)_, _[Shengji Wei](https://www.earthobservatory.sg/people/wei-shengji)_, _[Emma Hill](https://emmahill.squarespace.com/)_
 
-**Curators:** *Alok Bhardwaj, Shi Tong Chin*
+**Curators:** _[Alok Bhardwaj](https://earthobservatory.sg/people/alok-bhardwaj), [Shi Tong Chin](https://earthobservatory.sg/people/chin-shi-tong)_
 
 **References**:
 
