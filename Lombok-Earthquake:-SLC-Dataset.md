@@ -1,1 +1,0 @@
-Details on the S1 SLC datasets such as Path, sub-swath, time of acquisition etc. will be included in this section.
