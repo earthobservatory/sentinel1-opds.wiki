@@ -24,9 +24,18 @@ Processing of SLCs can be done via GMTSAR which is an open source interferometri
 
 ---
 
-### Methods and Data
-(WIP)
+### Methods and Data (WIP)
 
-### Results and Discussion
-(WIP)
+1. Kumamoto Earthquake Datasets
+<p align="center">
+<img src="https://github.com/earthobservatory/sentinel1-opds/blob/master/misc/kumamoto.png" width="750">
+</p>
+
+
+**Data Access (WIP)**
+
+|Pass      |Path      |Frame    |Dates considered for <br> generating interferogram |SLC Download <br>(from opendataset bucket)  | POEORB <br>(from ESA)|
+|----------|----------|---------|----------------------------------------------|------------------|-------------|
+
+
 
