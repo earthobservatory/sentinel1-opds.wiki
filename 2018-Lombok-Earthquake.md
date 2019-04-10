@@ -1,6 +1,6 @@
 
 ---
-###### _The content of the tutorial is produced by Rino Salman, PhD student at Earth Observatory of Singapore, in collaboration with postdoc scholars and faculty members at EOS (see [Acknowledgments](#acknowledgments)). For permission to reproduce or use the content here for your work, please [contact our researchers](https://earthobservatory.sg/research-group/geodesy-group-emma-hill/people)._
+###### _The content of the tutorial is produced by Rino Salman, PhD student at the Earth Observatory of Singapore (Nanyang Technological University, Singapore) in collaboration with postdoc scholars and faculty members at EOS (see [Acknowledgments](#acknowledgments)). For permission to reproduce or use the content here for your work, please [contact our researchers](https://earthobservatory.sg/research-group/geodesy-group-emma-hill/people)._
 ---
 
 ### Table of Contents
