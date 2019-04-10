@@ -21,7 +21,7 @@ Processing of SLCs can be done via GMTSAR which is an open source interferometri
 
 ---
 
-###### _At present, the GMTSAR code is not included in the tutorial. We will soon update the tutorial with properly annotated code for the users to produce interferograms with GMTSAR._
+###### _At present, the GMTSAR code is not included in the tutorial. We will soon update the tutorial with properly annotated code and SLC pairs for the users to produce interferograms with GMTSAR._
 
 ---
 
