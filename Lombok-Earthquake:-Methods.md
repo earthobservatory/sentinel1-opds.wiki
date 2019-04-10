@@ -1,1 +1,0 @@
-This section will include the description of the workflow of the data analysis. To maintain the readability of the tutorial, fine details of the workflow will be omitted. We will also summarize the packages of ISCE that are used in the analysis.
