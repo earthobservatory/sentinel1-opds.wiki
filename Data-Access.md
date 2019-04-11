@@ -1,5 +1,5 @@
 
-**Data Access (WIP)**
+**Data Access**
 
 |Event/Area|Pass      |Path         |Dates considered for <br> generating interferogram |SLC Download <br>(from opendataset bucket)  | POEORB <br>(from ESA)|
 |----------|----------|----------|----------------------------------------------|------------------|-------------|
