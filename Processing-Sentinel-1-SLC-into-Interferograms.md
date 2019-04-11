@@ -3,7 +3,7 @@
 ###### _For permission to use the content of the material for your work, please [contact our researchers](https://earthobservatory.sg/research-group/geodesy-group-emma-hill/people)._
 ---
 
-**Curators:** _[Alok Bhardwaj](https://earthobservatory.sg/people/alok-bhardwaj), [Shi Tong Chin](https://earthobservatory.sg/people/chin-shi-tong)_
+**Curators:** _[Alok Bhardwaj](https://earthobservatory.sg/people/alok-bhardwaj), [Shi Tong Chin](https://earthobservatory.sg/people/chin-shi-tong), [Nina Lin](http://www.earth.sinica.edu.tw/~ninalin/ninalin.htm)_
 
 ### Introduction
 
