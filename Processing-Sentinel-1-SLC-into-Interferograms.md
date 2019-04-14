@@ -24,7 +24,7 @@ Processing of SLCs can be done via GMTSAR which is an open source interferometri
 
 ---
 
-### Methods and Data (WIP)
+### Case Studies
 
 **Data Access**
 
