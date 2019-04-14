@@ -39,5 +39,5 @@ Processing of SLCs can be done via GMTSAR which is an open source interferometri
 
 Kumamoto Earthquake Interferogram 
 <p align="center">
-<img src="https://github.com/earthobservatory/sentinel1-opds/blob/master/misc/kumamoto.png" width="750">
+<img src="https://github.com/earthobservatory/sentinel1-opds/blob/master/misc/kumamoto/kumamoto.png" width="750">
 </p>
