@@ -14,6 +14,7 @@ Processing of SLCs can be done via GMTSAR which is an open source interferometri
  * [GMTSAR website](https://topex.ucsd.edu/gmtsar/)
  * [Installation instructions for GMTSAR](http://gmt.soest.hawaii.edu/projects/gmt5sar/wiki). 
  * [GMTSAR software course materials on UNAVCO website](https://www.unavco.org/education/professional-development/short-courses/course-materials/insar/insar.html)
+     * [GMTSAR handbook](https://topex.ucsd.edu/gmtsar/tar/GMTSAR_2ND_TEX.pdf)
  * [InSAR time series generation tutorial](https://topex.ucsd.edu/gmtsar/tar/sentinel_time_series.pdf) (by Scripps Institution of Oceanography)
 
 
