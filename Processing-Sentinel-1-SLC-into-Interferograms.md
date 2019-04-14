@@ -12,10 +12,11 @@ The Sentinel-1 SLC (S1 SLC) dataset contains the Synthetic Aperture Radar (SAR) 
 A SLC contains SAR amplitude and phase information. Amplitude refers to the strength of the signal backscattered from the ground, whereas phase carries distance information between the satellite and the ground. For a co-registered SLC pair, the difference in the phase information can be exploited to measure the changes in the topography that occurred between the acquisition of the SLCs in the pair. This phase difference, or interferometric phase, forms the interferogram, usually presented in the form of 2-pi cycles (or fringes). The main steps for generating an interferogram includes co-registration of SLCs and topography removal. For obtaining the continuous ground displacement field, phase unwrapping and phase to displacement conversion are applied. In this tutorial, we are demonstrating how to generate an interferogram from a given SLC pair.
 Processing of SLCs can be done via GMTSAR which is an open source interferometric SAR (InSAR) processing software based on Generic Mapping Tools (GMT). The following is a list of online resources to learn more about GMTSAR:
  * [GMTSAR website](https://topex.ucsd.edu/gmtsar/)
+         * [GMTSAR handbook](https://topex.ucsd.edu/gmtsar/tar/GMTSAR_2ND_TEX.pdf)
+         * [InSAR time series generation tutorial](https://topex.ucsd.edu/gmtsar/tar/sentinel_time_series.pdf) 
  * [Installation instructions for GMTSAR](http://gmt.soest.hawaii.edu/projects/gmt5sar/wiki). 
  * [GMTSAR software course materials on UNAVCO website](https://www.unavco.org/education/professional-development/short-courses/course-materials/insar/insar.html)
-     * [GMTSAR handbook](https://topex.ucsd.edu/gmtsar/tar/GMTSAR_2ND_TEX.pdf)
- * [InSAR time series generation tutorial](https://topex.ucsd.edu/gmtsar/tar/sentinel_time_series.pdf) (by Scripps Institution of Oceanography)
+
 
 
 
