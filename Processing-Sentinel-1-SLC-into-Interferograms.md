@@ -27,6 +27,6 @@ Processing of SLCs can be done via GMTSAR which is an open source interferometri
 
 ---
 
-### Case Studies
+### Tutotorial Case Studies
 
 1. [Kumamoto Earthquake Inteferogram](https://github.com/earthobservatory/sentinel1-opds/wiki/Interferogram-Generation:-Kumamoto-Earthquake)
