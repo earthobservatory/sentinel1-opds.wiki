@@ -10,6 +10,7 @@ S1 Single Look Complex (SLC) data are a Level 1 SAR product. SLC datasets are us
 
 1. **[Accessing the `sentinel1-slc-seasia-pds` bucket](https://github.com/earthobservatory/sentinel1-opds/blob/master/README.md)**
 1. **[Processing Sentinel-1 SLC into Interferograms](https://github.com/earthobservatory/sentinel1-opds/wiki/Processing-Sentinel-1-SLC-into-Interferograms)**
+    1. [Kumamoto Earthquake Inteferogram](https://github.com/earthobservatory/sentinel1-opds/wiki/Interferogram-Generation:-Kumamoto-Earthquake)
 
 
 #### Acknowledgements
