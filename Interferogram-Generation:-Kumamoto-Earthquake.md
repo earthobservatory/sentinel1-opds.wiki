@@ -42,12 +42,17 @@ Download Sentinel-1's Precise Orbital Data from ESA ([Table 1](), POEORB).<br> A
     * S: 32.290516
     * E: 133.095947
     * W: 129.962555
-       
-### 3. Batch processing scripts and config
+
 ---
 
 ###### _At present, the GMTSAR code is not included in the tutorial. We will soon update the tutorial with properly annotated code for the users to reproduce the results._
 ---
+
+
+### 3. Batch processing scripts and config
+### 4. Create directory structure for GMTSAR processing
+### 5. Run Alignment
+### 6. Process Sentinel-1A TOPS data to interferogram.
 
 ### 7. Inspecting the Interferograms
 The interferograms are all in the `intf` folders of respective subswath (`F1/F2/F3`) folders:
