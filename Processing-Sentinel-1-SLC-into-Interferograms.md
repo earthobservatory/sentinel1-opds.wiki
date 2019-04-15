@@ -17,6 +17,6 @@ Processing of SLCs can be done via GMTSAR which is an open source interferometri
  * [More GMTSAR software course materials on UNAVCO website](https://www.unavco.org/education/professional-development/short-courses/course-materials/insar/insar.html)
 
 
-### Tutotorial Case Studies
+### Tutorials and Case Studies
 
 1. [Kumamoto Earthquake Inteferogram](https://github.com/earthobservatory/sentinel1-opds/wiki/Interferogram-Generation:-Kumamoto-Earthquake)
