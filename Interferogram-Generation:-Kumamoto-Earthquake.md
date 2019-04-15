@@ -19,7 +19,7 @@ Sentinel-1 data is used in the tutorial to study ground displacements due to the
 
 ## Data and Methods
 
-Here, we are going to demonstrate how to create inteferograms to analyse ground deformation with [GMTSAR] from the Kumamoto earthquake event from Sentinel-1 co-seismic SLC Pair available through the AWS Public Dataset Program.
+Here, we are going to demonstrate how to create interferograms to analyse ground deformation with [GMTSAR] from the Kumamoto earthquake event from Sentinel-1 co-seismic SLC Pair available through the AWS Public Dataset Program.
 
 ##### Table 1: Satellite pass, path, frame number and download links of SLCs for the Lombok 2018 earthquakes. SLC pairs are created to generate interferograms to study ground displacement
 
@@ -33,16 +33,16 @@ Here, we are going to demonstrate how to create inteferograms to analyse ground 
 ---
 
 ### 1. Ensure you have GMTSAR installed.
-Installation instructions for GMTSAR can be found [here].
+Installation instructions for GMTSAR can be found [here](http://gmt.soest.hawaii.edu/projects/gmt5sar/wiki).
 
 ### 2. Download essential datasets
 1. **Sentinel-1 SLC Pair** <br>
-    Download the SLC Pair from opendataset ([Table 1](), SLC Download). <br> Alternatively, you may read more about accessing Sentinel-1 SLCs for Asia, South and Southeast Asia [here]. Unzip the SLCs, you will see a your SLC product is in a [SAFE format](https://sentinel.esa.int/web/sentinel/user-guides/sentinel-1-sar/data-formats/safe-specification).
+    Download the SLC Pair from the AWS Open Data bucket ([Table 1](), SLC Download). <br> Alternatively, you may read more about accessing Sentinel-1 SLCs for Asia, South and Southeast Asia [here]. Unzip the SLCs, you will see your SLC product is in a [SAFE format](https://sentinel.esa.int/web/sentinel/user-guides/sentinel-1-sar/data-formats/safe-specification).
 
 1. **Precise Orbital Data (POEORB)** <br>
 Download Sentinel-1's Precise Orbital Data from ESA ([Table 1](), POEORB).<br> Alternatively, you may search and obtain the POEORB independently for the period of interest (refer to Table 1) [here](https://qc.sentinel1.eo.esa.int/aux_poeorb/). 
     
-1. **SRTM Digital Elevation Model**<br> The DEM (`dem.grd`) file for the region of interest of our SLCs has to be acquired to geocode the final ouputs. You may obtain the DEM from https://topex.ucsd.edu/gmtsar/demgen/ with the following inputs:
+1. **SRTM Digital Elevation Model**<br> The DEM (`dem.grd`) file for the region of interest of our SLCs has to be acquired to geocode the final output. You may obtain the DEM from https://topex.ucsd.edu/gmtsar/demgen/ with the following inputs:
     * N: 34.816818
     * S: 32.290516
     * E: 133.095947
@@ -60,8 +60,8 @@ After downloading the SLCs, POEORB and DEM, download or copy the following scrip
 1. [`run_tops.sh`](https://github.com/earthobservatory/sentinel1-opds/blob/master/misc/kumamoto/run_tops.sh)<br>
     - Main script to run processing to create interferograms with `p2p_S1_TOPS.csh`
 
-### 4. Create folder structure for GMTSAR processing
-Create a new directory (in this example: `gmtsar-kuma`) which GMTSAR will run and create outputs on and reorganise the downloaded datasets and scripts as such:
+### 4. Create directory structure for GMTSAR processing
+Create a new directory (in this example: `gmtsar-test`) which GMTSAR will run and create outputs on and reorganise the downloaded datasets and scripts as such:
  
  ```
     eos-MB:gmtsar-test stchin$ tree -L 3
