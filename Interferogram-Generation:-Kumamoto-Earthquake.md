@@ -1,4 +1,4 @@
-**Curators:** _[Shi Tong Chin](https://earthobservatory.sg/people/chin-shi-tong), [Alok Bhardwaj](https://earthobservatory.sg/people/alok-bhardwaj) _
+**Curators:** _[Shi Tong Chin](https://earthobservatory.sg/people/chin-shi-tong), [Alok Bhardwaj](https://earthobservatory.sg/people/alok-bhardwaj)_
 
 
 ## Table of Contents
