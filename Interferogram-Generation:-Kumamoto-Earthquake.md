@@ -6,8 +6,7 @@
 1. [Introduction](#introduction)
 2. [Data and Methods](#data-and-methods)
 3. [Results and Discussion](#results-and-discussion)(WIP)
-4. [Conclusion](#conclusion) (WIP)
-5. [Acknowledgements](#acknowledgements)
+4. [Acknowledgements](#acknowledgements)
 
 ## Introduction
 
@@ -252,9 +251,6 @@ The unwrapped interferogram `./F1/intf/2016098_2016110/intf/unwrap_mask_ll.kml` 
 (WIP)
 The colored contours in the wrapped interferogram represent interference fringes between the two SLCs. A color cycle in the interferogram represents an elevation change of half of the sensor’s wavelength. If the fringes appear to be stacked together or closer to each other then it represents greater ground displacement in that region where the epicenter of the earthquake might be located.  
 
-
-## Conclusion 
-(WIP)
 
 ## Acknowledgements
 
