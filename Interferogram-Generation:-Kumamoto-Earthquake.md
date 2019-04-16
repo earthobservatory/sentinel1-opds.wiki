@@ -7,7 +7,7 @@
 2. [Data and Methods](#data-and-methods)
 3. [Results and Discussion](#results-and-discussion)(WIP)
 4. [Conclusion](#conclusion) (WIP)
-5. [Acknowledgments](#acknowledgments)
+5. [Acknowledgements](#acknowledgements)
 
 ## Introduction
 
