@@ -26,10 +26,6 @@ Here, we are going to demonstrate how to create interferograms to analyse ground
 |----------|----------|----------------------------------------------|------------------|-------------|
 |Ascending | 156 | 8th April 2016 <br> 20th April 2016 | [20160408_TN156](http://sentinel1-slc-seasia-pds.s3-website-ap-southeast-1.amazonaws.com/datasets/slc/v1.1/2016/04/08/S1A_IW_SLC__1SSV_20160408T091355_20160408T091430_010728_01001F_83EB/S1A_IW_SLC__1SSV_20160408T091355_20160408T091430_010728_01001F_83EB.zip) <br> [20160420_TN156](http://sentinel1-slc-seasia-pds.s3-website-ap-southeast-1.amazonaws.com/datasets/slc/v1.1/2016/04/20/S1A_IW_SLC__1SSV_20160420T091355_20160420T091423_010903_010569_F9CE/S1A_IW_SLC__1SSV_20160420T091355_20160420T091423_010903_010569_F9CE.zip)| [20160408](http://aux.sentinel1.eo.esa.int/POEORB/2016/04/28/S1A_OPER_AUX_POEORB_OPOD_20160428T121507_V20160407T225943_20160409T005943.EOF) <br> [20160420](http://aux.sentinel1.eo.esa.int/POEORB/2016/05/10/S1A_OPER_AUX_POEORB_OPOD_20160510T121510_V20160419T225943_20160421T005943.EOF)|
 
----
-
-###### ~~_At present, the GMTSAR code is not included in the tutorial. We will soon update the tutorial with properly annotated code for the users to reproduce the results._~~
----
 
 ### 1. Ensure you have GMTSAR installed.
 Installation instructions for GMTSAR can be found [here](http://gmt.soest.hawaii.edu/projects/gmt5sar/wiki).
